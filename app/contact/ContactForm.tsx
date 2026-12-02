@@ -13,6 +13,8 @@ type Errors = Partial<Record<"name" | "contact" | "message", string>>;
 export default function ContactForm() {
   const params = useSearchParams();
   const pre = params.get("interest");
+  // lets each bio link, post or poster say where an enquiry came from (e.g. /contact?source=ig-bio)
+  const source = (params.get("source") ?? "").replace(/[^a-z0-9-]/gi, "").slice(0, 30);
   const [form, setForm] = useState({
     name: "",
     email: "",
@@ -46,6 +48,7 @@ export default function ContactForm() {
       `Interested in: ${form.interest}`,
       form.email.trim() ? `Email: ${form.email.trim()}` : null,
       form.phone.trim() ? `Phone: ${form.phone.trim()}` : null,
+      source ? `Source: ${source}` : null,
       "",
       form.message.trim(),
     ]
