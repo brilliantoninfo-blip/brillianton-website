@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 import type * as T from "three";
 
 /**
- * "An Imagined City of Brilliance" — WebGL hero scene.
+ * "An Imagined City of Brilliance", WebGL hero scene.
  * The Brillianton mark is extruded into a 3D monument at the centre of a skyline of
  * pillar-towers. Pointer moves the camera; scroll lifts it away. Pauses off-screen.
  */
@@ -85,7 +85,7 @@ export default function CityScene({ className = "" }: { className?: string }) {
       monumentWrap.add(monument);
       world.add(monumentWrap);
 
-      // Halo rings — the "global" orbit
+      // Halo rings, the "global" orbit
       const ringMat = new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.6 });
       const ringA = new THREE.Mesh(new THREE.TorusGeometry(8.6, 0.028, 8, 200), ringMat);
       ringA.position.y = 5.2;

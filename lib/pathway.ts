@@ -31,7 +31,7 @@ export function decide(a: Answers): Result {
       href: "/programmes#institutions",
       interest: "Institutional partnership",
       headline: "Bring global exposure to your campus.",
-      why: "Brillianton partners with schools and colleges for Global Futures summits, orientation workshops, school twinning, MoUs, exchanges and summer schools — acting as the international relations desk you may not yet have.",
+      why: "Brillianton partners with schools and colleges for Global Futures summits, orientation workshops, school twinning, MoUs, exchanges and summer schools, acting as the international relations desk you may not yet have.",
       explore: [
         { label: "Programmes for institutions", href: "/programmes#institutions" },
         { label: "Every session we've run", href: "/insights#sessions" },
@@ -62,7 +62,7 @@ export function decide(a: Answers): Result {
       href: "/insights/leadership-school-finland-2026",
       interest: "Leadership School Finland 2026",
       headline: "Start with a short, powerful step abroad.",
-      why: "Eight days with JAMK University of Applied Sciences in Finland — three courses and three European credits in AI, Entrepreneurship and Business Communication. Future Fellows can then prepare you for funded postgraduate study.",
+      why: "Eight days with JAMK University of Applied Sciences in Finland: three courses and three European credits in AI, Entrepreneurship and Business Communication. Future Fellows can then prepare you for funded postgraduate study.",
       explore: [
         { label: "Leadership School Finland 2026 details", href: "/insights/leadership-school-finland-2026" },
         { label: "Future Fellows programme", href: "/programmes#future-fellows" },

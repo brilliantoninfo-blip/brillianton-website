@@ -4,8 +4,8 @@ import PathwayFinder from "@/components/PathwayFinder";
 import FAQ from "@/components/FAQ";
 
 export const metadata: Metadata = {
-  title: "Pathway Finder — Which Study Abroad or Scholarship Pathway Fits You?",
-  description: "Answer five quick questions to find your Brillianton pathway — Mission QS100, Future Fellows, Leadership School Finland or programmes for institutions.",
+  title: "Pathway Finder: Which Study Abroad or Scholarship Pathway Fits You?",
+  description: "Answer five quick questions to find your Brillianton pathway: Mission QS100, Future Fellows, Leadership School Finland or programmes for institutions.",
   alternates: { canonical: "/pathway-finder" },
 };
 

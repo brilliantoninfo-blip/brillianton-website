@@ -43,7 +43,7 @@ export default function CampusMoments() {
           </h2>
           <Reveal delay={0.1}>
             <p className="mt-6 max-w-md text-lg leading-relaxed text-ink/70">
-              Global Futures sessions bring Fulbright, Erasmus Mundus and doctoral scholars into classrooms — hosted at Escola International, The Global Public School and Shaziya International Campus.
+              Global Futures sessions bring Fulbright, Erasmus Mundus and doctoral scholars into classrooms, hosted at Escola International, The Global Public School and Shaziya International Campus.
             </p>
           </Reveal>
           <Reveal delay={0.15} className="mt-10 flex flex-wrap gap-6">

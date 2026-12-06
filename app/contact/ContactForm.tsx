@@ -79,7 +79,7 @@ export default function ContactForm() {
       className="rounded-[32px] bg-white/60 p-6 ring-1 ring-ink/5 sm:p-10"
     >
       <h2 className="text-title font-semibold text-ink">Send us a note</h2>
-      <p className="mt-2 text-ink/60">Your message opens in WhatsApp or your email app, ready to send — nothing is stored on this website.</p>
+      <p className="mt-2 text-ink/60">Your message opens in WhatsApp or your email app, ready to send. Nothing is stored on this website.</p>
 
       <div className="mt-10 grid gap-6 sm:grid-cols-2">
         <div className="sm:col-span-2">
@@ -106,7 +106,7 @@ export default function ContactForm() {
           <input id="phone" type="tel" autoComplete="tel" value={form.phone} onChange={set("phone")} className={field} aria-invalid={!!errors.contact} aria-describedby="contact-help" />
         </div>
         <p id="contact-help" className={`-mt-3 text-sm sm:col-span-2 ${errors.contact ? "text-[#c0262d]" : "text-ink/50"}`}>
-          {errors.contact ?? "Email or phone — at least one."}
+          {errors.contact ?? "Email or phone: at least one."}
         </p>
         <div>
           <label htmlFor="role" className={label}>
@@ -148,7 +148,7 @@ export default function ContactForm() {
         </Button>
       </div>
       <p role="status" className="mt-6 min-h-[1.5rem] text-sm text-royal">
-        {sent === "whatsapp" && "WhatsApp opened in a new tab with your message — just press send."}
+        {sent === "whatsapp" && "WhatsApp opened in a new tab with your message. Just press send."}
         {sent === "email" && "Your email app should open with your message ready to send."}
       </p>
     </form>

@@ -6,14 +6,14 @@ import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { Button, Eyebrow, Reveal, Tilt, ease } from "@/components/ui/primitives";
 
 const lines = [
-  "Your ambition is the starting point — not the application.",
+  "Your ambition is the starting point, not the application.",
   "Grade 8 is not too early to think about Oxford.",
-  "Fulbright, Chevening, DAAD — let's find the one that fits you.",
+  "Fulbright, Chevening, DAAD? Let's find the one that fits you.",
   "Great statements are lived first, then written.",
 ];
 
 /**
- * Brill — the face of Brillianton — as a layered depth portrait: frames, photo and notes
+ * Brill, the face of Brillianton, as a layered depth portrait: frames, photo and notes
  * sit on separate 3D planes that tilt with the pointer, while a speech bubble cycles his advice.
  */
 export default function MeetBrill() {
@@ -80,7 +80,7 @@ export default function MeetBrill() {
           </Reveal>
           <Reveal delay={0.1}>
             <p className="mt-6 text-lg leading-relaxed text-white/70">
-              Brill represents every mentee&apos;s guide: patient, ambitious on your behalf, and always one step ahead of the next deadline. Ask Brill anything — about programmes, timelines or where to begin.
+              Brill represents every mentee&apos;s guide: patient, ambitious on your behalf, and always one step ahead of the next deadline. Ask Brill anything about programmes, timelines or where to begin.
             </p>
           </Reveal>
 

@@ -16,7 +16,7 @@ export default function PathwaySection() {
             <SplitWords text="to begin?" delay={0.1} wordClassName={() => "italic-serif text-sun"} />
           </h2>
           <Reveal delay={0.1}>
-            <p className="mt-6 text-lg leading-relaxed text-white/70">Five quick questions. One recommended pathway — with what to explore first and a free consultation when you&apos;re ready.</p>
+            <p className="mt-6 text-lg leading-relaxed text-white/70">Five quick questions. One recommended pathway, with what to explore first and a free consultation when you&apos;re ready.</p>
           </Reveal>
         </div>
         <div className="lg:col-span-8">
