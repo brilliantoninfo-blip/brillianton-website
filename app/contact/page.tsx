@@ -7,7 +7,7 @@ import FAQ from "@/components/FAQ";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Contact — Free Admission & Scholarship Consultation in Calicut",
+  title: "Contact: Free Admission & Scholarship Consultation in Calicut",
   description:
     "Talk to Brillianton about admission to top global universities or fully funded scholarships. HiLite Business Park, Calicut, Kerala · WhatsApp +91 97781 17553 · info@brilliantonedu.com.",
   alternates: { canonical: "/contact" },

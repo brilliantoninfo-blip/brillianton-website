@@ -37,8 +37,8 @@ const questions: Question[] = [
     options: [
       { id: "top-uni", label: "Admission to a leading global university" },
       { id: "fellowship", label: "A fully funded Master's or fellowship" },
-      { id: "exposure", label: "Short global exposure — a summer school or immersion" },
-      { id: "unsure", label: "Not sure yet — still exploring" },
+      { id: "exposure", label: "Short global exposure: a summer school or immersion" },
+      { id: "unsure", label: "Not sure yet: still exploring" },
     ],
   },
   {
@@ -48,7 +48,7 @@ const questions: Question[] = [
       { id: "usa", label: "United States" },
       { id: "uk", label: "United Kingdom" },
       { id: "europe", label: "Europe" },
-      { id: "any", label: "Anywhere — the best fit" },
+      { id: "any", label: "Anywhere: the best fit" },
     ],
   },
   {
@@ -185,7 +185,7 @@ export default function PathwayFinder({ tone = "light" }: { tone?: "light" | "da
                   See the programme
                 </Link>
               </div>
-              <p className={`mt-6 text-xs ${muted}`}>Your answers stay in your browser. Recommendations are a starting point — the team will confirm fit in a conversation.</p>
+              <p className={`mt-6 text-xs ${muted}`}>Your answers stay in your browser. Recommendations are a starting point. The team will confirm fit in a conversation.</p>
             </motion.div>
           )
         )}

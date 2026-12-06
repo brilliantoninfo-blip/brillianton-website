@@ -26,7 +26,7 @@ export default function InstagramWall() {
             <h2 id="ig-title" className="mt-8 text-display font-semibold">
               <SplitWords text="Inside the" /> <SplitWords text="city of brilliance." delay={0.1} wordClassName={() => "italic-serif text-sun"} />
             </h2>
-            <p className="mt-5 max-w-xl text-lg text-white/70">Workshops, webinars, scholar sessions and mentee milestones — straight from {site.instagramHandle}.</p>
+            <p className="mt-5 max-w-xl text-lg text-white/70">Workshops, webinars, scholar sessions and mentee milestones, straight from {site.instagramHandle}.</p>
           </div>
           <div className="flex flex-wrap gap-3">
             <Button href="/insights#sessions" variant="sun">

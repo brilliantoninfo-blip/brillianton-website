@@ -65,7 +65,7 @@ export default function Mentors() {
             </h2>
           </div>
           <Reveal className="flex items-end gap-6 lg:col-span-5" delay={0.15}>
-            <p className="flex-1 text-lg leading-relaxed text-ink/65">Fulbright Scholars, an Erasmus Mundus Scholar, a Stanford researcher and international professionals — offering direct, one-to-one mentorship.</p>
+            <p className="flex-1 text-lg leading-relaxed text-ink/65">Fulbright Scholars, an Erasmus Mundus Scholar, a Stanford researcher and international professionals, offering direct, one-to-one mentorship.</p>
             <ReelCard compact className="w-[140px] shrink-0 sm:w-[170px]" />
           </Reveal>
         </div>
@@ -74,7 +74,7 @@ export default function Mentors() {
           <MentorGrid />
         </div>
 
-        {/* Achievers' Dialogue — real webinar series */}
+        {/* Achievers' Dialogue, real webinar series */}
         <Reveal className="mt-8">
           <div className="grid overflow-hidden rounded-[28px] bg-ink text-white lg:grid-cols-12">
             <div className="relative aspect-[16/10] bg-[#0b1650] lg:col-span-5 lg:aspect-auto lg:min-h-[320px]">
@@ -86,7 +86,7 @@ export default function Mentors() {
               <ul className="mt-6 space-y-2 text-white/75">
                 {latest.speakers.map((s) => (
                   <li key={s.name}>
-                    <span className="font-semibold text-white">{s.name}</span> — {s.credential}
+                    <span className="font-semibold text-white">{s.name}</span>: {s.credential}
                   </li>
                 ))}
               </ul>

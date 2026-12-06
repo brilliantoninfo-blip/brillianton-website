@@ -24,9 +24,9 @@ export type Guide = {
 export const guides: Guide[] = [
   {
     slug: "top-university-admissions",
-    metaTitle: "Ivy League & Oxbridge Admission Mentorship Program — Premium University Admissions from Kerala",
+    metaTitle: "Ivy League & Oxbridge Admission Mentorship Program: Premium University Admissions from Kerala",
     metaDescription:
-      "A premium university admission mentorship program from Kerala for Grades 8–12 students aiming at Oxford, Cambridge, the Ivy League and QS Top 100 universities — profile building, research exposure, application strategy and interview preparation.",
+      "A premium university admission mentorship program from Kerala for Grades 8–12 students aiming at Oxford, Cambridge, the Ivy League and QS Top 100 universities: profile building, research exposure, application strategy and interview preparation.",
     keywords: [
       "premium university admission mentorship program",
       "Ivy League admission mentorship program",
@@ -42,14 +42,14 @@ export const guides: Guide[] = [
     h1: "Oxford, Cambridge & Ivy League admissions",
     accent: "start years before you apply.",
     intro:
-      "Brillianton's Mission QS100 is a premium university admission mentorship program for Grades 8–12 students aiming at Oxford, Cambridge, the Ivy League and other QS Top 100 universities — guided by mentors who have studied and researched at leading institutions.",
+      "Brillianton's Mission QS100 is a premium university admission mentorship program for Grades 8–12 students aiming at Oxford, Cambridge, the Ivy League and other QS Top 100 universities, guided by mentors who have studied and researched at leading institutions.",
     image: "/brand/dream-globally.jpg",
     imageAlt: "A graduate in cap and gown looking up at a domed historic university building",
     sections: [
       {
         heading: "What leading universities look for",
         body:
-          "Admissions differ by country — interviews and subject depth in the UK, breadth and essays in the US — but they share one question: will this student thrive here and contribute? Strong grades open the door. Sustained curiosity, genuine initiative and a coherent personal story decide who walks through it. Those take years to build, which is why mentorship should start well before the application.",
+          "Admissions differ by country (interviews and subject depth in the UK, breadth and essays in the US), but they share one question: will this student thrive here and contribute? Strong grades open the door. Sustained curiosity, genuine initiative and a coherent personal story decide who walks through it. Those take years to build, which is why mentorship should start well before the application.",
       },
       {
         heading: "How Mission QS100 prepares students",
@@ -91,7 +91,7 @@ export const guides: Guide[] = [
     slug: "scholarship-guidance",
     metaTitle: "Fully Funded Scholarship & Fellowship Guidance: Fulbright, Chevening, DAAD, Erasmus Mundus",
     metaDescription:
-      "Mentorship for fully funded international fellowships and scholarships — Fulbright, Chevening, Commonwealth, DAAD and Erasmus Mundus — led by fellowship alumni and researchers. Eligibility mapping, SOP and interview preparation.",
+      "Mentorship for fully funded international fellowships and scholarships (Fulbright, Chevening, Commonwealth, DAAD and Erasmus Mundus), led by fellowship alumni and researchers. Eligibility mapping, SOP and interview preparation.",
     keywords: [
       "fully funded scholarship guidance India",
       "Fulbright Chevening application help",
@@ -104,24 +104,24 @@ export const guides: Guide[] = [
     h1: "Fully funded scholarships",
     accent: "mentored by people who won them.",
     intro:
-      "Future Fellows helps undergraduates, postgraduates and young professionals prepare for premier, fully funded international fellowships — with eligibility mapping, narrative building and mock interviews led by fellowship alumni and researchers.",
+      "Future Fellows helps undergraduates, postgraduates and young professionals prepare for premier, fully funded international fellowships, with eligibility mapping, narrative building and mock interviews led by fellowship alumni and researchers.",
     image: "/brand/graduate-walking.jpg",
     imageAlt: "Illustration of a graduate in academic robes walking forward with a book",
     sections: [
       {
         heading: "The fellowships we prepare mentees for",
         points: [
-          { title: "Fulbright-Nehru Fellowships — USA", text: "The flagship India–US exchange for master's study, doctoral research, teaching and professional development, administered in India by USIEF." },
-          { title: "Chevening Scholarships — UK", text: "The UK government's global scholarship programme for one-year master's degrees, for people with demonstrated leadership potential." },
-          { title: "Commonwealth Scholarships — UK", text: "UK-funded master's and PhD scholarships for talented candidates from Commonwealth countries." },
-          { title: "DAAD — Germany", text: "The German Academic Exchange Service funds master's study, doctoral research and research stays in Germany." },
-          { title: "Erasmus Mundus Joint Masters — Europe", text: "Integrated master's programmes with study in at least two European countries, offered by university consortia." },
+          { title: "Fulbright-Nehru Fellowships: USA", text: "The flagship India–US exchange for master's study, doctoral research, teaching and professional development, administered in India by USIEF." },
+          { title: "Chevening Scholarships: UK", text: "The UK government's global scholarship programme for one-year master's degrees, for people with demonstrated leadership potential." },
+          { title: "Commonwealth Scholarships: UK", text: "UK-funded master's and PhD scholarships for talented candidates from Commonwealth countries." },
+          { title: "DAAD: Germany", text: "The German Academic Exchange Service funds master's study, doctoral research and research stays in Germany." },
+          { title: "Erasmus Mundus Joint Masters: Europe", text: "Integrated master's programmes with study in at least two European countries, offered by university consortia." },
         ],
       },
       {
         heading: "How Future Fellows mentorship works",
         points: [
-          { title: "Eligibility mapping", text: "Matching each mentee to the fellowships that genuinely fit their field, stage and goals — a full cycle ahead." },
+          { title: "Eligibility mapping", text: "Matching each mentee to the fellowships that genuinely fit their field, stage and goals, a full cycle ahead." },
           { title: "Narrative construction", text: "Statements of purpose and essays that are specific, honest and forward-looking." },
           { title: "Mock interviews", text: "Interview preparation led by awardees and researchers who have been through these processes." },
           { title: "100 Dreams, 100 Fellowships", text: "Strategic preparation for ambitious students across partner colleges, including the Global Fellowship Orientation workshop series." },
@@ -156,9 +156,9 @@ export const guides: Guide[] = [
   },
   {
     slug: "study-abroad-mentorship-kerala",
-    metaTitle: "Study Abroad Mentorship in Kerala — Calicut (Kozhikode) | Brillianton",
+    metaTitle: "Study Abroad Mentorship in Kerala: Calicut (Kozhikode) | Brillianton",
     metaDescription:
-      "Looking for study abroad guidance in Kerala? Brillianton is an international academic mentorship organisation in Calicut (Kozhikode) — long-term mentorship for top universities, scholarships and fellowships, with sessions across Kerala.",
+      "Looking for study abroad guidance in Kerala? Brillianton is an international academic mentorship organisation in Calicut (Kozhikode), offering long-term mentorship for top universities, scholarships and fellowships, with sessions across Kerala.",
     keywords: [
       "study abroad consultants Kerala",
       "study abroad guidance Calicut",
@@ -178,7 +178,7 @@ export const guides: Guide[] = [
       {
         heading: "Mentorship, not a study-abroad agency",
         body:
-          "Most study-abroad services meet students at the application. We start earlier: building the academic profile, research, leadership and story that strong applications are made of. Our mentors are fellowship alumni and researchers — not sales agents.",
+          "Most study-abroad services meet students at the application. We start earlier: building the academic profile, research, leadership and story that strong applications are made of. Our mentors are fellowship alumni and researchers, not sales agents.",
       },
       {
         heading: "Across Kerala, on campus and online",
@@ -208,7 +208,7 @@ export const guides: Guide[] = [
       },
       {
         q: "How is Brillianton different from study abroad consultants?",
-        a: "We are a mentorship organisation. Instead of focusing only on applications, we guide students over the long term — profile, research, leadership, narrative and interviews — with mentors who have earned these opportunities themselves.",
+        a: "We are a mentorship organisation. Instead of focusing only on applications, we guide students over the long term (profile, research, leadership, narrative and interviews) with mentors who have earned these opportunities themselves.",
       },
       {
         q: "Can I meet the team in Calicut?",

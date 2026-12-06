@@ -1,7 +1,7 @@
 /**
  * Single source of truth for Brillianton content.
  * Everything here comes from Brillianton's own material (brochure, company deck,
- * existing website) — keep it that way: no invented stats, partners or contacts.
+ * existing website), keep it that way: no invented stats, partners or contacts.
  */
 
 export const site = {
@@ -10,7 +10,7 @@ export const site = {
   url: "https://www.brilliantonedu.com", // primary domain on Vercel; the bare domain redirects here
   tagline: "Global vision. Personal guidance.",
   description:
-    "Brillianton Global Education runs a premium university admission mentorship program for students aiming at Oxford, Cambridge, the Ivy League and QS Top 100 universities, plus mentorship for fully funded fellowships and scholarships — from Calicut, Kerala.",
+    "Brillianton Global Education runs a premium university admission mentorship program for students aiming at Oxford, Cambridge, the Ivy League and QS Top 100 universities, plus mentorship for fully funded fellowships and scholarships, from Calicut, Kerala.",
   email: "info@brilliantonedu.com",
   phone: "+91 97781 17553",
   phoneHref: "tel:+919778117553",
@@ -66,7 +66,7 @@ export const programmes: Programme[] = [
     duration: "10-month structured cohort · 2026–27",
     summary:
       "A long-term mentorship pathway that helps school students build strong academic profiles and prepare, step by step, for admission to leading global universities.",
-    promise: "From first ambition to final application — with a mentor and an individual roadmap at every stage.",
+    promise: "From first ambition to final application, with a mentor and an individual roadmap at every stage.",
     focus: [
       { title: "Academic profile development", detail: "A distinctive profile built over years, not assembled in the final term." },
       { title: "Research exposure", detail: "Mentored projects and genuine intellectual inquiry, with pathways toward publication." },
@@ -85,7 +85,7 @@ export const programmes: Programme[] = [
     audience: "Undergraduates, postgraduates & young professionals",
     duration: "Alumni-led mentorship",
     summary:
-      "A mentorship pathway toward international fellowships, scholarships and global academic opportunities — guided by people who have earned them.",
+      "A mentorship pathway toward international fellowships, scholarships and global academic opportunities, guided by people who have earned them.",
     promise: "Eligibility mapping, narrative building, applications and interviews, mentored by fellowship alumni and researchers.",
     focus: [
       { title: "International scholarship discovery", detail: "Finding the fellowships that genuinely match your field, stage and goals." },
@@ -103,7 +103,7 @@ export const programmes: Programme[] = [
 export const institutionServices = {
   schools: {
     title: "Go Global School Network",
-    lead: "For schools building global exposure into the academic year — not bolting it on.",
+    lead: "For schools building global exposure into the academic year, not bolting it on.",
     items: [
       "Global Futures Summits and workshops on campus",
       "School twinning and partnerships with international schools",
@@ -124,15 +124,15 @@ export const institutionServices = {
 };
 
 export const approach = [
-  { step: "Discover", line: "Understand the student.", detail: "Interests, strengths, ambitions and the destinations worth aiming for — mapped honestly before anything is planned." },
+  { step: "Discover", line: "Understand the student.", detail: "Interests, strengths, ambitions and the destinations worth aiming for, mapped honestly before anything is planned." },
   { step: "Develop", line: "Build real substance.", detail: "Research exposure, leadership, competitions and skills, developed over time with a mentor alongside." },
   { step: "Prepare", line: "Shape the story.", detail: "University and fellowship lists, personal narrative, portfolio and interview readiness." },
-  { step: "Apply", line: "Execute with clarity.", detail: "Statements, documents, references and deadlines — structured so nothing is left to the last week." },
+  { step: "Apply", line: "Execute with clarity.", detail: "Statements, documents, references and deadlines, structured so nothing is left to the last week." },
   { step: "Progress", line: "Keep moving forward.", detail: "Mentorship continues beyond results: transitions, next opportunities and long-term growth." },
 ];
 
 export const pillars = [
-  { title: "Expert mentorship", detail: "Mentors are fellowship alumni and researchers — Fulbright, Erasmus Mundus and doctoral scholars — not sales agents." },
+  { title: "Expert mentorship", detail: "Mentors are fellowship alumni and researchers (Fulbright, Erasmus Mundus and doctoral scholars), not sales agents." },
   { title: "Personalised guidance", detail: "Every mentee follows an individual roadmap shaped around who they are, not a template." },
   { title: "Global academic exposure", detail: "Webinars, summits, summer schools and conversations with people already studying abroad." },
   { title: "Structured development", detail: "Clear stages and milestones, so growth is deliberate rather than accidental." },
@@ -170,8 +170,8 @@ export const webinars: Webinar[] = [
       { name: "Amiya Sur", credential: "Chevening Scholar (2022–23), University of Manchester" },
     ],
     recordings: [
-      { title: "Maknoon Wani — Part 1", url: "https://youtu.be/VhBIMX4VkmM" },
-      { title: "Amiya Sur — Part 2", url: "https://youtu.be/hREIspOhsBI" },
+      { title: "Maknoon Wani: Part 1", url: "https://youtu.be/VhBIMX4VkmM" },
+      { title: "Amiya Sur: Part 2", url: "https://youtu.be/hREIspOhsBI" },
     ],
     poster: "/webinar-posters/session-2-amiya-sur.jpg",
   },

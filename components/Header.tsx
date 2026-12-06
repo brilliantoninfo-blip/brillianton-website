@@ -59,7 +59,7 @@ export default function Header() {
             scrolled || open ? "bg-ink/75 shadow-[0_10px_40px_-10px_rgba(3,8,32,0.6)] ring-1 ring-white/10 backdrop-blur-xl" : "bg-transparent"
           }`}
         >
-          <Link href="/" aria-label="Brillianton Global Education — home" className="rounded-full">
+          <Link href="/" aria-label="Brillianton Global Education: home" className="rounded-full">
             <Logo />
           </Link>
 

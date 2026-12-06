@@ -9,7 +9,7 @@ export default function NotFound() {
         <h1 className="display-wide mt-6 text-huge font-extrabold uppercase">
           Off the <span className="italic-serif normal-case text-sun">map.</span>
         </h1>
-        <p className="mt-6 max-w-md text-lg text-white/70">This page doesn&apos;t exist — but plenty of opportunities do.</p>
+        <p className="mt-6 max-w-md text-lg text-white/70">This page doesn&apos;t exist, but plenty of opportunities do.</p>
         <div className="mt-10">
           <Button href="/" variant="sun">
             Back to home

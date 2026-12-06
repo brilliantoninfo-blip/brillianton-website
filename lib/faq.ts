@@ -1,4 +1,4 @@
-/** Frequently asked questions — answers use only facts from Brillianton's own material. */
+/** Frequently asked questions, answers use only facts from Brillianton's own material. */
 export type FaqItem = { q: string; a: string };
 
 export const faqs: FaqItem[] = [
@@ -8,7 +8,7 @@ export const faqs: FaqItem[] = [
   },
   {
     q: "Is Brillianton a study-abroad agency?",
-    a: "No. Instead of one-off application counselling, we mentor students over months and years — building the academic profile, research, leadership and personal story that strong applications are made of. Our mentors are fellowship alumni and researchers, not sales agents.",
+    a: "No. Instead of one-off application counselling, we mentor students over months and years, building the academic profile, research, leadership and personal story that strong applications are made of. Our mentors are fellowship alumni and researchers, not sales agents.",
   },
   {
     q: "Who is Mission QS100 for?",
@@ -16,7 +16,7 @@ export const faqs: FaqItem[] = [
   },
   {
     q: "Who is Future Fellows for?",
-    a: "Future Fellows is for undergraduates, postgraduates and young professionals preparing for prestigious, fully funded international fellowships and scholarships such as Fulbright, Chevening, Erasmus Mundus, Commonwealth and DAAD — with eligibility mapping, narrative building and mock interviews led by awardees and researchers.",
+    a: "Future Fellows is for undergraduates, postgraduates and young professionals preparing for prestigious, fully funded international fellowships and scholarships such as Fulbright, Chevening, Erasmus Mundus, Commonwealth and DAAD, with eligibility mapping, narrative building and mock interviews led by awardees and researchers.",
   },
   {
     q: "When should a student start preparing for a top global university?",
@@ -24,7 +24,7 @@ export const faqs: FaqItem[] = [
   },
   {
     q: "Who are the mentors?",
-    a: "Our scholar faculty includes Fulbright Scholars, an Erasmus Mundus Scholar, a Fulbright post-doctoral fellow at UCLA, a PhD research scholar at Stanford University and international professionals — offering direct, one-to-one mentorship.",
+    a: "Our scholar faculty includes Fulbright Scholars, an Erasmus Mundus Scholar, a Fulbright post-doctoral fellow at UCLA, a PhD research scholar at Stanford University and international professionals, offering direct, one-to-one mentorship.",
   },
   {
     q: "Is the mentorship online or in person?",
@@ -32,11 +32,11 @@ export const faqs: FaqItem[] = [
   },
   {
     q: "Does Brillianton guarantee admission or a scholarship?",
-    a: "No one can honestly guarantee that — decisions rest with universities and funding bodies. What we provide is structured, expert mentorship that helps each student become the strongest version of their candidacy.",
+    a: "No one can honestly guarantee that. Decisions rest with universities and funding bodies. What we provide is structured, expert mentorship that helps each student become the strongest version of their candidacy.",
   },
   {
     q: "Can schools and colleges partner with Brillianton?",
-    a: "Yes. We run Global Futures summits and orientation workshops, support school twinning and teacher upskilling, and act as an international relations desk for colleges — from university MoUs and exchanges to summer schools.",
+    a: "Yes. We run Global Futures summits and orientation workshops, support school twinning and teacher upskilling, and act as an international relations desk for colleges, from university MoUs and exchanges to summer schools.",
   },
   {
     q: "How do I get started?",

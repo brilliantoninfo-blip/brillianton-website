@@ -5,12 +5,12 @@ import { motion, useScroll, useTransform, type MotionValue } from "framer-motion
 import { Eyebrow, LineLink, Photo, Reveal } from "@/components/ui/primitives";
 
 const statement =
-  "Global opportunities are not won through applications. They are earned through the right mentorship — and that journey begins long before anyone applies.";
+  "Global opportunities are not won through applications. They are earned through the right mentorship, and that journey begins long before anyone applies.";
 const highlight = new Set(["applications.", "mentorship", "begins"]);
 
 function Word({ word, progress, range }: { word: string; progress: MotionValue<number>; range: [number, number] }) {
   const opacity = useTransform(progress, range, [0.14, 1]);
-  const accent = highlight.has(word.replace(/[—,]/g, ""));
+  const accent = highlight.has(word.replace(/,/g, ""));
   return (
     <motion.span style={{ opacity }} className={`mr-[0.25em] inline-block ${accent ? "italic-serif text-royal" : ""}`}>
       {word}
@@ -62,12 +62,12 @@ export default function Vision() {
             </Reveal>
             <Reveal delay={0.1}>
               <p className="mt-6 text-lg leading-relaxed text-ink/70">
-                Leading universities and fellowship panels read for evidence — sustained curiosity, real responsibility, and growth over time. An application can only present what already exists. So Brillianton starts earlier: with students in Grades 8–12, and with graduates long before fellowship cycles open.
+                Leading universities and fellowship panels read for evidence: sustained curiosity, real responsibility and growth over time. An application can only present what already exists. So Brillianton starts earlier: with students in Grades 8–12, and with graduates long before fellowship cycles open.
               </p>
             </Reveal>
             <Reveal delay={0.15}>
               <p className="mt-5 text-lg leading-relaxed text-ink/70">
-                We are not a study-abroad agency. We are mentors — fellowship alumni and researchers — who stay with a student from first ambition to final admission, and beyond.
+                We are not a study-abroad agency. We are mentors (fellowship alumni and researchers) who stay with a student from first ambition to final admission, and beyond.
               </p>
             </Reveal>
             <Reveal delay={0.2}>

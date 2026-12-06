@@ -94,7 +94,7 @@ export default function SessionsGallery({ limit, tone = "light" }: { limit?: num
                 type="button"
                 onClick={() => show(i)}
                 className={`group relative block w-full overflow-hidden rounded-[18px] text-left ring-1 ${dark ? "bg-navy ring-white/10" : "bg-white ring-ink/5"}`}
-                aria-label={`${s.title} — ${s.series}. Open larger`}
+                aria-label={`${s.title}: ${s.series}. Open larger`}
               >
                 <Image
                   src={sessionSrc(s)}
@@ -138,7 +138,7 @@ export default function SessionsGallery({ limit, tone = "light" }: { limit?: num
               className="grid max-h-full w-full max-w-5xl gap-6 overflow-y-auto text-white lg:grid-cols-[minmax(0,1fr)_320px] lg:items-center"
             >
               <div className="relative mx-auto w-full max-w-[560px]">
-                <Image src={sessionSrc(current)} alt={`${current.title}${current.detail ? ` — ${current.detail}` : ""}`} width={current.w} height={current.h} sizes="(min-width:1024px) 560px, 92vw" className="h-auto max-h-[78vh] w-full rounded-2xl object-contain" />
+                <Image src={sessionSrc(current)} alt={`${current.title}${current.detail ? `, ${current.detail}` : ""}`} width={current.w} height={current.h} sizes="(min-width:1024px) 560px, 92vw" className="h-auto max-h-[78vh] w-full rounded-2xl object-contain" />
               </div>
               <div>
                 <p className="eyebrow text-sun">{current.series}</p>

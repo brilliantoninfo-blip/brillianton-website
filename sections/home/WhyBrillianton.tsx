@@ -7,7 +7,7 @@ import { pillars } from "@/lib/site";
 
 /**
  * Six reasons as oversized typographic rows. The active row is swept by a
- * sunlight-yellow panel (hover, keyboard focus or tap) — no floating imagery.
+ * sunlight-yellow panel (hover, keyboard focus or tap), no floating imagery.
  */
 export default function WhyBrillianton() {
   const [active, setActive] = useState<number | null>(null);

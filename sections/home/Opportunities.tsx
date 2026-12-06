@@ -21,7 +21,7 @@ export default function Opportunities() {
           </div>
           <Reveal className="lg:col-span-5" delay={0.15}>
             <p className="text-lg leading-relaxed text-ink/65">
-              Scholarships, fellowships, internships and summer programmes across the world. Search by country, level or field — and walk the campus before you apply.
+              Scholarships, fellowships, internships and summer programmes across the world. Search by country, level or field, and walk the campus before you apply.
             </p>
           </Reveal>
         </div>

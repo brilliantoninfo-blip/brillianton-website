@@ -17,17 +17,17 @@ const faq: { q: string; a: string; link?: { href: string; label: string } }[] = 
   },
   {
     q: "Is Brillianton a study-abroad agency?",
-    a: "No. We're a mentorship organisation. Instead of one-off counselling at application time, we guide students over months and years — building the profile, research, leadership and story that strong applications are made of.",
+    a: "No. We're a mentorship organisation. Instead of one-off counselling at application time, we guide students over months and years, building the profile, research, leadership and story that strong applications are made of.",
     link: { href: "/about", label: "Our philosophy" },
   },
   {
     q: "When should I start?",
-    a: "Earlier than you think. For school students, Grade 8 or 9 gives time for real depth. For fellowships, start a full application cycle ahead — many requirements, like work experience or research, take time to build.",
+    a: "Earlier than you think. For school students, Grade 8 or 9 gives time for real depth. For fellowships, start a full application cycle ahead. Many requirements, like work experience or research, take time to build.",
     link: { href: "/insights/mentorship-before-the-application", label: "Why start early" },
   },
   {
     q: "Who are the mentors?",
-    a: "Fellowship alumni and researchers — Fulbright Scholars, an Erasmus Mundus Scholar, a Stanford PhD researcher and more. People who have walked the path themselves.",
+    a: "Fellowship alumni and researchers: Fulbright Scholars, an Erasmus Mundus Scholar, a Stanford PhD researcher and more. People who have walked the path themselves.",
     link: { href: "/about#mentors", label: "Meet the mentors" },
   },
   {
@@ -57,7 +57,7 @@ export default function BrillGuide() {
   const [open, setOpen] = useState(false);
   const [typing, setTyping] = useState(false);
   const [msgs, setMsgs] = useState<Msg[]>([
-    { from: "brill", text: "Hi, I'm Brill — your guide at Brillianton. Ask me anything about our mentorship programmes." },
+    { from: "brill", text: "Hi, I'm Brill, your guide at Brillianton. Ask me anything about our mentorship programmes." },
   ]);
   const [asked, setAsked] = useState<string[]>([]);
   const listRef = useRef<HTMLDivElement>(null);

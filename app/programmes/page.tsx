@@ -8,7 +8,7 @@ import FAQ from "@/components/FAQ";
 import { institutionServices, photos } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Premium University Admission Mentorship Program — Mission QS100 & Future Fellows",
+  title: "Premium University Admission Mentorship Program: Mission QS100 & Future Fellows",
   description:
     "Mission QS100 mentors Grades 8–12 students for Oxford, Cambridge, Ivy League and QS Top 100 admissions. Future Fellows prepares graduates for fully funded fellowships like Fulbright, Chevening and DAAD. Plus programmes for schools and colleges.",
   alternates: { canonical: "/programmes" },
@@ -21,7 +21,7 @@ export default function ProgrammesPage() {
         eyebrow="Our programmes"
         title="Built for the"
         accent="long road."
-        intro="Two flagship mentorship pathways for students, and a partnership model for institutions. No guaranteed outcomes — just structured, expert guidance that makes every candidate stronger."
+        intro="Two flagship mentorship pathways for students, and a partnership model for institutions. No guaranteed outcomes. Just structured, expert guidance that makes every candidate stronger."
         image="/brand/graduate-walking.jpg"
         imageAlt="Illustration of a graduate in academic robes walking forward"
         illustration
@@ -63,7 +63,7 @@ export default function ProgrammesPage() {
             </div>
             <Reveal className="lg:col-span-5">
               <p className="text-lg leading-relaxed text-white/70">
-                Brillianton acts as the internationalisation partner for academic institutions — building structured global exposure into a school&apos;s calendar, and serving as the international relations desk for colleges that do not yet have one.
+                Brillianton acts as the internationalisation partner for academic institutions, building structured global exposure into a school&apos;s calendar, and serving as the international relations desk for colleges that do not yet have one.
               </p>
             </Reveal>
           </div>

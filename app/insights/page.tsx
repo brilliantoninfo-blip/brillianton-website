@@ -9,7 +9,7 @@ import { sessions } from "@/lib/sessions";
 import { photos, site, webinars } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Insights — Scholarship Updates, Admission Advice & Webinars",
+  title: "Insights: Scholarship Updates, Admission Advice & Webinars",
   description:
     "Scholarship and fellowship updates, advice on admission to leading universities, Statement of Purpose tips, webinar recordings and every Brillianton session.",
   alternates: { canonical: "/insights" },
@@ -22,7 +22,7 @@ export default function InsightsPage() {
         eyebrow="Insights & resources"
         title="Notes from"
         accent="the journey."
-        intro="Scholarship updates, fellowship opportunities, university spotlights, application advice and student development — written by the Brillianton team."
+        intro="Scholarship updates, fellowship opportunities, university spotlights, application advice and student development, written by the Brillianton team."
         image={photos.curvedLibrary}
         imageAlt="Curved shelves of a grand library"
       />
@@ -40,7 +40,7 @@ export default function InsightsPage() {
               </h2>
             </div>
             <p className="text-lg text-ink/65 lg:col-span-5">
-              {sessions.length} posters and clips from Global Fellowship Orientation, Global Futures, Achievers&apos; Dialogue and guest sessions — straight from {site.instagramHandle}.
+              {sessions.length} posters and clips from Global Fellowship Orientation, Global Futures, Achievers&apos; Dialogue and guest sessions, straight from {site.instagramHandle}.
             </p>
           </div>
           <div className="mt-12">
@@ -60,7 +60,7 @@ export default function InsightsPage() {
                 Achievers&apos; <span className="italic-serif text-sun">Dialogue.</span>
               </h2>
             </div>
-            <p className="text-lg text-white/70 lg:col-span-5">Free sessions with scholars who made it — Chevening, Harvard, Erasmus Mundus. Every recording is free to watch.</p>
+            <p className="text-lg text-white/70 lg:col-span-5">Free sessions with scholars who made it: Chevening, Harvard, Erasmus Mundus. Every recording is free to watch.</p>
           </div>
 
           <div className="mt-16 space-y-6">
@@ -78,7 +78,7 @@ export default function InsightsPage() {
                     <ul className="mt-6 space-y-2 text-white/75">
                       {w.speakers.map((s) => (
                         <li key={s.name}>
-                          <span className="font-semibold text-white">{s.name}</span> — {s.credential}
+                          <span className="font-semibold text-white">{s.name}</span>: {s.credential}
                         </li>
                       ))}
                     </ul>

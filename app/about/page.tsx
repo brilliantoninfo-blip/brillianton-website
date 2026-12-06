@@ -9,9 +9,9 @@ import FinalCTA from "@/sections/home/FinalCTA";
 import { photos } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "About Us — International Academic Mentorship in Calicut, Kerala",
+  title: "About Us: International Academic Mentorship in Calicut, Kerala",
   description:
-    "Brillianton Global Education is an international academic mentorship organisation at HiLite Business Park, Calicut — mentoring students for top global universities, scholarships and fellowships, and helping institutions go global.",
+    "Brillianton Global Education is an international academic mentorship organisation at HiLite Business Park, Calicut, mentoring students for top global universities, scholarships and fellowships, and helping institutions go global.",
   alternates: { canonical: "/about" },
 };
 
@@ -43,7 +43,7 @@ export default function AboutPage() {
         eyebrow="About Brillianton"
         title="Global vision."
         accent="Personal guidance."
-        intro="Brillianton Global Education helps ambitious students reach the world's leading universities and fellowships, and helps schools and colleges build genuine international ecosystems — through structured mentorship rather than one-off counselling."
+        intro="Brillianton Global Education helps ambitious students reach the world's leading universities and fellowships, and helps schools and colleges build genuine international ecosystems, through structured mentorship rather than one-off counselling."
         image="/brand/event-booth.jpg"
         imageAlt="Students at the Brillianton Global Education stand at an education fair"
       />
@@ -64,12 +64,12 @@ export default function AboutPage() {
           <div className="space-y-6 text-lg leading-relaxed text-ink/70 lg:col-span-6 lg:col-start-7">
             <Reveal>
               <p>
-                Brillianton is built on one idea: that global opportunities require preparation, direction and mentorship. Not paperwork at the last minute — but years of deliberate growth with someone who knows the way.
+                Brillianton is built on one idea: that global opportunities require preparation, direction and mentorship. Not paperwork at the last minute, but years of deliberate growth with someone who knows the way.
               </p>
             </Reveal>
             <Reveal delay={0.05}>
               <p>
-                We offer personal guidance, research exposure and global networks that stay with a student from first ambition to final admission. Our mentors are fellowship alumni, doctoral researchers and international professionals — not sales agents.
+                We offer personal guidance, research exposure and global networks that stay with a student from first ambition to final admission. Our mentors are fellowship alumni, doctoral researchers and international professionals, not sales agents.
               </p>
             </Reveal>
             <Reveal delay={0.1}>
@@ -148,7 +148,7 @@ export default function AboutPage() {
             </Reveal>
             <Reveal delay={0.1}>
               <p className="mt-6 text-lg leading-relaxed text-ink/70">
-                Headquartered at HiLite Business Park, Calicut, Brillianton works with students across Kerala and beyond — through digital cohorts, on-campus summits, school and college workshops, and webinars with scholars from Oxford, Harvard, Manchester and more.
+                Headquartered at HiLite Business Park, Calicut, Brillianton works with students across Kerala and beyond, through digital cohorts, on-campus summits, school and college workshops, and webinars with scholars from Oxford, Harvard, Manchester and more.
               </p>
             </Reveal>
             <Reveal delay={0.15}>

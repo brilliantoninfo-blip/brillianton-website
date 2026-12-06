@@ -6,9 +6,9 @@ import FinalCTA from "@/sections/home/FinalCTA";
 import { photos } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Global Opportunities — Fulbright, Chevening, DAAD, Erasmus Mundus & Commonwealth",
+  title: "Global Opportunities: Fulbright, Chevening, DAAD, Erasmus Mundus & Commonwealth",
   description:
-    "Explore fully funded fellowships and scholarships for Indian students — Fulbright-Nehru, Chevening, DAAD, Erasmus Mundus, Commonwealth — plus Leadership School Finland and pathways to top universities.",
+    "Explore fully funded fellowships and scholarships for Indian students (Fulbright-Nehru, Chevening, DAAD, Erasmus Mundus, Commonwealth), plus Leadership School Finland and pathways to top universities.",
   alternates: { canonical: "/opportunities" },
 };
 
@@ -19,7 +19,7 @@ export default function OpportunitiesPage() {
         eyebrow="Global opportunities"
         title="Where ambition"
         accent="can take you."
-        intro="Search scholarships, fellowships, internships and summer programmes by country, level and type. Each links to its official source — always confirm eligibility, funding and deadlines there."
+        intro="Search scholarships, fellowships, internships and summer programmes by country, level and type. Each links to its official source. Always confirm eligibility, funding and deadlines there."
       />
 
       <section className="bg-sand py-20 sm:py-28" aria-label="Opportunity finder">
@@ -39,7 +39,7 @@ export default function OpportunitiesPage() {
               </h2>
             </Reveal>
             <Reveal delay={0.1}>
-              <p className="mt-6 text-lg leading-relaxed text-ink/70">With JAMK University of Applied Sciences — for eligible undergraduate students.</p>
+              <p className="mt-6 text-lg leading-relaxed text-ink/70">With JAMK University of Applied Sciences, for eligible undergraduate students.</p>
             </Reveal>
             <dl className="mt-10 grid grid-cols-2 gap-px overflow-hidden rounded-3xl bg-ink/10 sm:grid-cols-4">
               {[
@@ -57,7 +57,7 @@ export default function OpportunitiesPage() {
                 </div>
               ))}
             </dl>
-            <p className="mt-6 text-ink/70">AI · Entrepreneurship · Business Communication — across Jyväskylä, Helsinki and Porvoo.</p>
+            <p className="mt-6 text-ink/70">AI · Entrepreneurship · Business Communication, across Jyväskylä, Helsinki and Porvoo.</p>
             <div className="mt-10 flex flex-wrap gap-3">
               <Button href="/insights/leadership-school-finland-2026">Read details</Button>
               <Button href="/contact?interest=Leadership%20School%20Finland%202026" variant="ghost" className="text-ink">
